@@ -3,14 +3,12 @@ package com.example.firstevent.controller;
 import com.example.firstevent.DataStore;
 import com.example.firstevent.model.Course;
 import com.example.firstevent.model.Enrollment;
-import org.springframework.web.bind.annotation.GetMapping;
-import org.springframework.web.bind.annotation.PathVariable;
-import org.springframework.web.bind.annotation.PostMapping;
-import org.springframework.web.bind.annotation.RequestParam;
+import org.springframework.web.bind.annotation.*;
 
 import java.util.ArrayList;
 import java.util.List;
 
+@RestController
 public class EnrollmentController {
 
     // 学生选课 (POST /enroll?studentId=1&courseId=101)
