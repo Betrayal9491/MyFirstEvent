@@ -19,7 +19,7 @@ public class CourseController {
     //添加课程
     @PostMapping
     public Course add(@RequestBody Course course){
-        int newId = DataStore.courses.size() + 1;//容量+1
+        int newId = DataStore.courses.size() + 1;//递增
         course.setId(newId);//传参数，通过接口调用函数
         DataStore.courses.put(newId,course);
         return course;

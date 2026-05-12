@@ -1,11 +1,20 @@
 package com.example.firstevent.model;
 
+
+import jakarta.persistence.*;
+
+@Entity
+@Table(name = "course")
 public class Course {
+
+    @Id
+    @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Integer id;
     private String name;
 
-    public Course(Integer id, String name) {
-        this.id = id;
+    public Course() {}
+
+    public Course(String name) {
         this.name = name;
     }
 
