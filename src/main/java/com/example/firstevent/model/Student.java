@@ -4,7 +4,8 @@ import jakarta.persistence.*;
 
 @Entity
 @Table(name = "student")
-public class Student {
+public class Student
+{
 
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
@@ -12,7 +13,8 @@ public class Student {
     private String name;
 
     public Student() {}
-    public Student(String name){
+    public Student(String name)
+    {
         this.name = name;
     }
 
