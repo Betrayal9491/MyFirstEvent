@@ -7,14 +7,17 @@ import org.springframework.web.bind.annotation.RestController;
 
 @SpringBootApplication
 @RestController
-public class FirstEventApplication {
+public class FirstEventApplication
+{
 
-    public static void main(String[] args) {
+    public static void main(String[] args)
+    {
         SpringApplication.run(FirstEventApplication.class, args);
     }
 
     @GetMapping("/hello")
-    public String hello(){
+    public String hello()
+    {
         return "Hello Spring Boot!";
     }
 
